@@ -32,7 +32,9 @@ function Header() {
                             </li>
                             <li className="nav-item px-2 position-relative">
                                 <i className="fa-regular fa-user"></i>
-                                <span className="badge text-black">{loggedInUsername.username}</span>
+                                <span className="badge text-black">
+                                    {loggedInUsername?.username || "Guest"}
+                                </span>
                             </li>
                             <li className="nav-item px-2 position-relative">
                                 <i className="fa-regular fa-heart"></i>
