@@ -1,0 +1,152 @@
+/* ProductDetail.css */
+
+/* General Styles */
+.text-center {
+    text-align: center;
+}
+
+.font-monospace {
+    font-family: monospace;
+}
+
+.py-4 {
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+}
+
+.py-2 {
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+}
+
+.px-5 {
+    padding-left: 3rem;
+    padding-right: 3rem;
+}
+
+.my-5 {
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+}
+
+.mb-4 {
+    margin-bottom: 1.5rem;
+}
+
+.mb-3 {
+    margin-bottom: 1rem;
+}
+
+.px-3 {
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+.py-3 {
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+}
+
+/* Image Styles */
+.imageChange {
+    width: 100%;
+    border-radius: 5px;
+}
+
+/* Detail Section Styles */
+.detail h3 {
+    font-size: 2rem;
+}
+
+.detail h5 {
+    font-size: 1.25rem;
+}
+
+.detail p {
+    font-size: 1rem;
+}
+
+
+/* Button Styles */
+.btn-buy-now {
+    background-color: #17a2b8;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.btn-buy-now:hover {
+    background-color: #138496;
+}
+
+.btn i {
+    margin-right: 0.5rem;
+}
+
+/* Star Ratings */
+.text-info {
+    color: #17a2b8;
+}
+
+.fas.fa-star {
+    color: #ffc107; /* Gold color for stars */
+}
+.price-section {
+    display: flex;
+    align-items: center;
+}
+
+.price {
+    margin-right: 20px;
+    color: #333;
+}
+
+.original-price {
+    text-decoration: line-through;
+    color: #d9534f; /* Bootstrap danger color */
+}
+
+.sale {
+    color: #5cb85c; /* Bootstrap success color */
+}
+
+.text-info {
+    display: flex;
+    align-items: center;
+}
+
+.text-info .fa-star {
+    color: #f0ad4e; /* Bootstrap warning color */
+}
+
+.btn-buy-now {
+    display: flex;
+    align-items: center;
+}
+
+.btn-buy-now .fa-cart-plus {
+    margin-right: 8px;
+}
+
+/* Media Queries for Responsive Design */
+@media (max-width: 768px) {
+    .px-5 {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    .imageChange {
+        margin-bottom: 1rem;
+    }
+
+    .detail h3 {
+        font-size: 1.5rem;
+    }
+
+    .detail h5 {
+        font-size: 1rem;
+    }
+}

@@ -1,0 +1,90 @@
+/* productItem.css */
+
+/* Sửa tên lớp từ .productIteam thành .productItem */
+.productItem {
+    padding: 15px;
+    margin-bottom: 20px; /* Thêm khoảng cách dưới cùng */
+}
+
+.card {
+    width: 250px; /* Chiều rộng cố định */
+    height: 400px; /* Chiều cao cố định */
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    overflow: hidden; /* Ẩn phần nội dung tràn ra ngoài */
+    transition: transform 0.3s, box-shadow 0.3s; /* Hiệu ứng chuyển đổi mượt mà */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-size: 14px;
+    margin-bottom: 20px; /* Thêm khoảng cách dưới cùng */
+}
+
+.card:hover {
+    transform: translateY(-10px); /* Di chuyển lên khi di chuột */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2); /* Tạo bóng đổ khi di chuột */
+}
+
+.product-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+    margin-bottom: 20px; /* Thêm khoảng cách dưới cùng */
+}
+
+.product-image {
+    width: 100%;
+    height: auto;
+    max-height: 200px; /* Điều chỉnh theo thiết kế của bạn */
+    object-fit: cover; /* Giữ tỉ lệ hình ảnh */
+    margin-bottom: 15px;
+}
+
+.card-body {
+    padding: 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+/* Tăng kích thước chữ để dễ đọc hơn */
+.card-title {
+    font-size: 16px; /* Tăng kích thước chữ */
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.product-name {
+    margin-bottom: 10px;
+    color: #333;
+    font-size: 14px; /* Kích thước chữ đồng bộ */
+    font-weight: 500;
+}
+
+/* Cập nhật kích thước chữ để nhất quán và dễ đọc */
+.product-price {
+    color: #999;
+    font-size: 14px; /* Kích thước chữ đồng bộ */
+    text-decoration: line-through; /* Gạch ngang giá cũ */
+}
+
+
+/* Đảm bảo NavLink không chuyển màu xanh hoặc đổi màu */
+.product-item a {
+    text-decoration: none; /* Không gạch chân liên kết */
+    color: inherit; /* Giữ nguyên màu chữ */
+}
+
+.product-item a:hover,
+.product-item a:active,
+.product-item a:focus {
+    color: inherit; /* Giữ nguyên màu chữ khi hover, active, focus */
+}
+
+/* Thêm khoảng cách dưới cùng cho h1 */
+h1 {
+    margin-bottom: 20px; /* Bạn có thể điều chỉnh giá trị này theo nhu cầu */
+}

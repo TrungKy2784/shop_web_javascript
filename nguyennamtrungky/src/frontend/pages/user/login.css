@@ -1,0 +1,56 @@
+/* LoginUser.css */
+
+
+.login-page {
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: white; /* White background for the form container */
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.login-page h1 {
+    color: #41a0f8; /* Light blue color for the heading */
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.form-group label {
+    color: #41a0f8;; /* Light blue color for the labels */
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.form-group input {
+    width: 100%;
+    border: 1px solid #41a0f8;; /* Light blue border for the input fields */
+    border-radius: 5px;
+    padding: 10px;
+    margin-top: 5px;
+}
+
+.form-group input:focus {
+    border-color: #80cfd2; /* Darker shade of light blue for focus state */
+    box-shadow: 0 0 5px rgba(70, 140, 180, 0.5);
+}
+
+.form-group button {
+    width: 100%;
+    background-color: #41a0f8;; /* Light blue background for the button */
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.form-group button:hover {
+    background-color: #5050fb; /* Darker shade of light blue for hover state */
+}

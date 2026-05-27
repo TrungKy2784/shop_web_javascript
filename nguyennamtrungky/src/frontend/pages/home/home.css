@@ -1,0 +1,145 @@
+/* Existing styles */
+.card {
+    width: 250px; /* Fixed width */
+    height: 400px; /* Fixed height */
+    border: 1px solid #dddddd;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-size: 14px;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(77, 181, 255, 0.489);
+}
+
+.product-image {
+    width: 100%;
+    max-width: 350px;
+}
+
+.product-title {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.product-rating {
+    display: flex;
+    align-items: center;
+}
+
+.product-rating .fa-star {
+    color: #FFD700; /* Gold color for stars */
+}
+
+.product-views {
+    margin-left: 15px;
+    color: #555;
+}
+
+.product-description {
+    font-family: 'Arial', sans-serif;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.product-price {
+    color: blue;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    margin-right: 10px;
+}
+
+.product-price del {
+    color: #999;
+    margin-right: 10px;
+}
+
+.product-discount {
+    color: red;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.quantity {
+    display: flex;
+    align-items: center;
+}
+
+.quantity .input-group-btn .btn {
+    background-color: #28a745;
+    color: #fff;
+}
+
+.quantity .form-control {
+    text-align: center;
+}
+
+.btn-success {
+    background-color: #28a745;
+    border-color: #28a745;
+}
+
+.btn-success:hover {
+    background-color: #218838;
+    border-color: #1e7e34;
+}
+
+/* Scoped styles for the news section */
+.news-section .card {
+    width: 100%; /* Adjust as needed for news section cards */
+    height: auto;
+    margin-bottom: 20px;
+}
+
+.news-section .card-title {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.news-section .card-text {
+    font-size: 14px;
+}
+
+.news-section img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Existing content sale styles */
+.content-sale {
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
+.content-sale h2 {
+    flex-basis: 100%; /* Ensures the heading takes up the full width */
+    display: flex;
+    align-items: center; /* Vertically centers the spinner with the heading */
+}
+
+h2 {
+    margin-bottom: 20px; /* Adjust as needed */
+}
+.banner .nav-item {
+    overflow: hidden; /* Ensures any part of the image outside the container is hidden */
+    display: inline-block; /* Ensures nav-item fits around the img element */
+    position: relative; /* Required for pseudo-elements */
+  }
+  
+  .banner .nav-item img {
+    display: block; /* Removes the space below the image */
+    width: 100%; /* Ensures image fills the container */
+    transition: transform 0.3s ease-in-out; /* Smooth transition effect */
+  }
+  
+  .banner .nav-item:hover img {
+    transform: scale(1.1); /* Scales the image up on hover */
+  }
+  
